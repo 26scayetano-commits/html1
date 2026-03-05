@@ -1,0 +1,88 @@
+/* Color Palette: Spring */
+:root {
+    --meadow-green: #e8f5e9;
+    --leaf-green: #81c784;
+    --blossom-pink: #fce4ec;
+    --hover-green: #c8e6c9;
+    --text-dark: #2e7d32;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: var(--meadow-green);
+    color: var(--text-dark);
+}
+
+/* Navigation Bar */
+nav {
+    background-color: white;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    flex: 1;
+    max-width: 150px;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: bold;
+    display: block;
+    padding: 15px 0;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover Effect */
+nav a:hover {
+    background-color: var(--hover-green);
+}
+
+/* Layout */
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #388e3c;
+    margin-bottom: 30px;
+}
+
+.image-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 5px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* About Page Specific */
+.about-container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+}
